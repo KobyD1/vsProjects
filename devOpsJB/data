@@ -1,0 +1,7 @@
+from datetime import date, time
+
+
+
+milliseconds = time.time_ns() // 1_000_000
+print (f"the milliseconds is {milliseconds}")
+print (date.today())
