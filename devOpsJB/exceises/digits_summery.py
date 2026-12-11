@@ -1,6 +1,9 @@
+import math
+
+
 num = 234
 
-
+sqr = math.sqrt(9)
 num_as_str  = str(num)
 l = len(num_as_str)
 if l ==3:
