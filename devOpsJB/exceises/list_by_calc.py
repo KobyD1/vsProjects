@@ -33,4 +33,8 @@ for date in dates:
             update_value = curent_value + 1
             result["2"] = update_value
 
-print (f"the result is {result}")
+        # case 3:
+            # adding_to_months_result
+
+
+    print (f"the result is {result}")
