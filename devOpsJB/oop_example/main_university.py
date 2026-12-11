@@ -12,3 +12,5 @@ student_2 = Student("Jane Due",True,45)
 student_1.grade_avg_calc(grades_1)
 student_2.grade_avg_calc(grades_2)
 student_1.analyze_student_age(age_1)
+
+
