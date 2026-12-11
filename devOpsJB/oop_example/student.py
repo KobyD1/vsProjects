@@ -7,4 +7,11 @@ class Student:
 
     def grade_avg_calc(self, grades):
         print ("into Student grade_avg_calc method ")
+        sum = 0 
+        for grade in grades:
+            print (f"grade = {grade}")
+            sum += grade
+        avg = sum / len(grades)
+        print (f"average = {avg}")
+        return avg
 
