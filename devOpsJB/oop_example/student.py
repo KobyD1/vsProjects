@@ -15,3 +15,10 @@ class Student:
         print (f"average = {avg}")
         return avg
 
+    def analyze_student_age(self, age):
+        print ("into Student analyze_student_age method ")
+        if age < 18:
+            print (f"student  is a junior")
+        else:
+            print (f"student  is an adult")
+
