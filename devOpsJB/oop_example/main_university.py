@@ -1,7 +1,7 @@
 
 
 
-from oop_example.student import Student
+from student import Student
 
 grades = [45,67,77,88,90,100]
 student_1 = Student("John Due",True,30)
