@@ -1,0 +1,20 @@
+# 1. add function to lecture class for calculate the salary with 30% tax 
+# the function will recived 2 parameters salary and tax - return salary 
+# lecture will init with first name and last name 
+
+
+
+# 2. create first class for date without init parameters 
+# it will contains 2 function 
+# b. for return the month in digits 
+# a. for return the month in words
+
+# second class for product with init parameters for type , brand 
+# with function for calculate the price VS month 
+# according if month is 12  the product will have 20% discount 
+# if month is January the product will have 10% discount
+# calculate the price after discount at current time 
+# calculate the price after discount at month January 
+
+
+
