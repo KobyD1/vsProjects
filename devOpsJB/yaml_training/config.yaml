@@ -1,0 +1,7 @@
+service:
+  name: data_pipeline
+  timeout_seconds: 30
+
+storage:
+  output_dir: "./output"
+  overwrite: false

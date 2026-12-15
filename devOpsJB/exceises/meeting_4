@@ -17,4 +17,8 @@
 # calculate the price after discount at month January 
 
 
-
+# data
+# Product - price_calc , it will get price , month and return final price 
+# product_1 = Product("adidas",shirt)
+# current_month = data.get_curent_month()
+# product_1.price_calc(200,curent_month)
