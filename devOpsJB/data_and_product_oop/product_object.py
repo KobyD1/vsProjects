@@ -5,8 +5,9 @@ class productObject():
         self.brand = brand
         self.type= type
 
-    def tax_calculator(month,price):
-        print (f"calculating price for price {price}")
+    def tax_calculator(self,month,price):
+        print (f"calculating price for  {price} ")
+        print (self.brand) 
 
         if month ==12:
             final_price = price * 0.8
