@@ -1,3 +1,4 @@
+1. 
 While using Python and Object-Oriented programming:
 Check disk usage at the start of the process.
 Create a directory (temp_dir) that contains: 3 x log files ending with .log, 4 x data files ending with .data.
@@ -9,7 +10,7 @@ Check disk usage, and if it is above 60%, print an additional message.
 
 
 
-
+2. 
 The data in the data files (employees_data_v3.txt in the example) follows the format shown below.
 Write a function and use it 
 when receiving an IP address (on which an attack was performed) to print the employee's details.
