@@ -1,0 +1,21 @@
+Employee Name,Employee ID,MAC Address,Department,IP Address
+Noa Cohen,1001,3C:22:FB:0C:8C:7D,Engineering,192.168.10.101
+Daniel Levy,1002,94:57:A5:47:34:2C,QA Automation,192.168.10.102
+Maya Avraham,1003,8C:85:90:10:0F:2F,DevOps,192.168.10.103
+Itai Mizrahi,1004,94:57:A5:77:0D:65,Security,192.168.10.104
+Shira Peretz,1005,8C:85:90:70:E5:8E,Product,192.168.10.105
+Omer Biton,1006,00:1B:44:51:D8:AE,Engineering,192.168.10.106
+Yael Dahan,1007,00:1A:A0:4F:6E:AC,QA Automation,192.168.10.107
+Alon Gabai,1008,3C:22:FB:2F:C2:31,IT Infrastructure,192.168.10.108
+Tamar Azoulay,1009,A4:83:E7:B0:87:16,Data Science,192.168.10.109
+Roi Hadad,1010,F0:18:98:3F:C1:28,Engineering,192.168.10.110
+Lior Katz,1011,00:1A:A0:B9:62:23,DevOps,192.168.10.111
+Hila Friedman,1012,00:1B:44:74:94:28,HR,192.168.10.112
+Guy Shapira,1013,94:57:A5:33:C2:8E,Security,192.168.10.113
+Roni Barak,1014,F0:18:98:BA:53:BD,QA Automation,192.168.10.114
+Idan Malka,1015,A4:83:E7:6B:88:24,Engineering,192.168.10.115
+Michal Segal,1016,D4:BE:D9:7D:53:EC,Finance,192.168.10.116
+Yonatan Alon,1017,8C:85:90:8A:70:A6,Product,192.168.10.117
+Orit Golan,1018,00:1B:44:75:10:A1,IT Infrastructure,192.168.10.118
+Avihai Nachum,1019,8C:85:90:89:21:6C,Engineering,192.168.10.119
+Hadar Weiss,1020,A4:83:E7:6C:FF:CA,Marketing,192.168.10.120
