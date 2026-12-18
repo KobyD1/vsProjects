@@ -1,0 +1,9 @@
+
+
+student:
+  name: David
+  is_adult: Yes   
+  is_active: true
+  has_paid: False
+  has_pass: off
+
