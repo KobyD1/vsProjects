@@ -27,10 +27,9 @@ class diskUtils():
             with open(f"{folder_path}\logs_{i}.log", "w", encoding="utf-8") as f:
                 print (f" creating  file  at {folder_path}")
 
-                
-                f.write("first line \n")
-                f.write("second line \n")
-                f.write("third line \n")
+                f.write("first line log \n")
+                f.write("second line log\n")
+                f.write("third line log\n")
 
 
 
