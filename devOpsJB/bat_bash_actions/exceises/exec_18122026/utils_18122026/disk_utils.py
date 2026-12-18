@@ -1,5 +1,6 @@
 
 
+import os
 import shutil
 
 
@@ -18,5 +19,18 @@ class diskUtils():
 
         return usage.total,usage.used,usage.free
 
-    def create_folder_and_files(self,logs_amount,data_amount,)
+    def create_folder_and_files(self,logs_amount,data_amount,folder_path):
+        os.makedirs(f"{folder_path}",exist_ok=True)
+        print (f" folder created at {folder_path}")
+
+        for i in range(logs_amount):
+            with open(f"{folder_path}\logs_{i}.log", "w", encoding="utf-8") as f:
+                print (f" creating  file  at {folder_path}")
+
+                
+                f.write("first line \n")
+                f.write("second line \n")
+                f.write("third line \n")
+
+
 
