@@ -1,0 +1,13 @@
+flags:
+  enabled: yes          
+  headless: no         
+
+countries:
+  israel: IL
+  norway_raw: NO       
+  norway_quoted: "NO"   
+
+labels:
+  answer_yes: "yes"     
+  answer_no: "no"       
+

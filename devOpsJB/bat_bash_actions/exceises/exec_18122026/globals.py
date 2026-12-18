@@ -1,0 +1,3 @@
+IP_TO_FIND = "185.231.219.77"
+KERNEL_TEXT =  "Kernel panic"
+USSAGE = 0.6
