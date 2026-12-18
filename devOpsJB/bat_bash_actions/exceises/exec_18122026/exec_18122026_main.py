@@ -14,11 +14,16 @@ disk_oper = diskUtils()
 file_oper = fileUtils()
 user_home = Path.home()  
 # need to verify source files exist at home/temp  
-src_file = user_home / "temp" / "brureforce.log"
+src_file_logs = user_home / "temp" / "brureforce.log"
+src_file_data = user_home / "temp" / "employees_data_v3.txt"
+
 
 disk_oper.get_disk_ussage()
 path_dest = disk_oper.create_folder_and_files(3,4,path_dest)
-shutil.copy2 (str(src_file), str(path_dest/"bruteForce_crash_Logs.log"))
+shutil.copy2 (src_file_logs, path_dest/"bruteForce_crash_Logs.log")
+shutil.copy2 (src_file_data, path_dest/"data.text")
+
+
 
 
 
