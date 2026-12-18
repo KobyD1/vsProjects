@@ -31,5 +31,7 @@ class diskUtils():
                 f.write("second line log\n")
                 f.write("third line log\n")
 
+        return folder_path
+
 
 

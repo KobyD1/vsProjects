@@ -1,3 +1,104 @@
-first line 
-second line 
-third line 
+2024-06-23 21:13:40 server sshd[18001]: Accepted password for developer from 192.168.1.55 port 60212 ssh2
+2024-06-23 21:13:41 server sshd[18001]: pam_unix(sshd:session): session opened for user developer by (uid=0)
+
+2024-06-23 21:14:01 server sshd[18422]: Failed password for invalid user admin from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:02 server sshd[18422]: Failed password for invalid user test from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:03 server sshd[18422]: Failed password for invalid user guest from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:04 server sshd[18422]: Failed password for invalid user ubuntu from 185.231.219.77 port 51244 ssh2
+
+2024-06-23 21:14:05 server sshd[19001]: Accepted publickey for ubuntu from 10.0.0.12 port 50122 ssh2
+2024-06-23 21:14:05 server sshd[19001]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+
+2024-06-23 21:14:05 server sshd[18422]: Failed password for root from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:06 server sshd[18422]: Failed password for root from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:07 server sshd[18422]: Failed password for invalid user oracle from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:08 server sshd[18422]: Failed password for invalid user ftp from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:09 server sshd[18422]: Failed password for invalid user deploy from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:10 server sshd[18422]: Failed password for invalid user admin1 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:11 server sshd[18422]: Failed password for invalid user admin2 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:12 server sshd[18422]: Failed password for invalid user admin3 from 185.231.219.77 port 51244 ssh2
+
+2024-06-23 21:14:12 server sshd[19055]: Accepted password for support from 192.168.1.77 port 60311 ssh2
+2024-06-23 21:14:12 server sshd[19055]: pam_unix(sshd:session): session opened for user support by (uid=0)
+
+2024-06-23 21:14:13 server sshd[18422]: Failed password for invalid user user from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:14 server sshd[18422]: Failed password for invalid user user1 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:15 server sshd[18422]: Failed password for invalid user user2 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:16 server sshd[18422]: Failed password for invalid user postgres from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:17 server sshd[18422]: Failed password for invalid user mysql from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:18 server sshd[18422]: Failed password for invalid user backup from 185.231.219.77 port 51244 ssh2
+
+2024-06-23 21:14:18 server sshd[19100]: Accepted password for admin from 192.168.1.90 port 60444 ssh2
+2024-06-23 21:14:18 server sshd[19100]: pam_unix(sshd:session): session opened for user admin by (uid=0)
+
+2024-06-23 21:14:19 server sshd[18422]: Failed password for invalid user support from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:20 server sshd[18422]: Failed password for invalid user sysadmin from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:21 server sshd[18422]: Failed password for invalid user developer from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:22 server sshd[18422]: Failed password for invalid user dev from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:23 server sshd[18422]: Failed password for invalid user test1 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:24 server sshd[18422]: Failed password for invalid user test2 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:25 server sshd[18422]: Failed password for invalid user test3 from 185.231.219.77 port 51244 ssh2
+
+2024-06-23 21:14:25 server sshd[19300]: Accepted password for qa from 192.168.1.123 port 60555 ssh2
+
+2024-06-23 21:14:26 server sshd[18422]: Failed password for invalid user docker from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:27 server sshd[18422]: Failed password for invalid user git from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:28 server sshd[18422]: Failed password for invalid user gitlab from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:29 server sshd[18422]: Failed password for invalid user jenkins from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:30 server sshd[18422]: Failed password for invalid user pipeline from 185.231.219.77 port 51244 ssh2
+
+2024-06-23 21:14:31 server sshd[19200]: Accepted publickey for deploy from 10.0.0.15 port 50155 ssh2
+2024-06-23 21:14:31 server sshd[19200]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+
+2024-06-23 21:14:31 server sshd[18422]: Failed password for invalid user monitor from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:32 server sshd[18422]: Failed password for invalid user service from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:33 server sshd[18422]: Failed password for invalid user service1 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:34 server sshd[18422]: Failed password for invalid user service2 from 185.231.219.77 port 51244 ssh2
+
+2024-06-23 21:14:35 server sshd[18422]: Failed password for invalid user admin4 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:36 server sshd[18422]: Failed password for invalid user admin5 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:37 server sshd[18422]: Failed password for invalid user admin6 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:38 server sshd[18422]: Failed password for invalid user admin7 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:39 server sshd[18422]: Failed password for invalid user admin8 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:40 server sshd[18422]: Failed password for invalid user admin9 from 185.231.219.77 port 51244 ssh2
+
+2024-06-23 21:14:41 server sshd[19300]: Accepted password for qa from 192.168.1.120 port 60555 ssh2
+2024-06-23 21:14:41 server sshd[19300]: pam_unix(sshd:session): session opened for user qa by (uid=0)
+
+2024-06-23 21:14:41 server sshd[18422]: Failed password for invalid user admin10 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:42 server sshd[18422]: Failed password for root from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:43 server sshd[18422]: Failed password for root from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:44 server sshd[18422]: Failed password for root from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:52 server sshd[18422]: Failed password for invalid user dev1 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:53 server sshd[18422]: Failed password for invalid user test10 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:54 server sshd[18422]: Failed password for invalid user test20 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:55 server sshd[18422]: Failed password for invalid user test30 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:56 server sshd[18422]: Failed password for invalid user test11 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:57 server sshd[18422]: Failed password for invalid user test21 from 185.231.219.77 port 51244 ssh2
+2024-06-23 21:14:58 server sshd[18422]: Failed password for invalid user test31 from 185.231.219.77 port 51244 ssh2
+
+
+
+
+2024-06-23 00:00:16 Unable to handle kernel NULL pointer dereference at virtual address 00000000
+2024-06-23 00:00:16 pgd = c0004000
+2024-06-23 00:00:16 [00000000] *pgd=00000000
+2024-06-23 00:00:16 Internal error: Oops: 5 [#1] SMP ARM
+2024-06-23 00:00:16 Modules linked in: sensor_driver motor_ctrl i2c_core
+2024-06-23 00:00:17 CPU: 0 PID: 123 Comm: sensor_task Not tainted 5.4.12-custom #3
+2024-06-23 00:00:17 Hardware name: CustomBoard RevA2
+2024-06-23 00:00:18 PC is at sensor_update+0x1C/0x80
+2024-06-23 00:00:18 LR is at main_loop+0x48/0x100
+2024-06-23 00:00:18 pc : [<80213F3C>]    lr : [<8010A1B0>]    psr: 60000013
+2024-06-23 00:00:19 sp : 9f0a1e00  ip : 00000000  fp : 9f0a1e38
+2024-06-23 00:00:19 r10: 00000001  r9 : 20001F20  r8 : DEADBEEF
+2024-06-23 00:00:20 r7 : 00000004  r6 : 00000000  r5 : 9f0a1e50  r4 : 9f0a1e20
+2024-06-23 00:00:20 r3 : 00000000  r2 : 00000000  r1 : 20001F20  r0 : 00000000
+2024-06-23 00:00:21 Process sensor_task (pid: 123, stack limit = 0x9f0a0020)
+2024-06-23 00:00:21 Stack trace:
+2024-06-23 00:00:21  [<80213F3C>] sensor_update+0x1C/0x80
+2024-06-23 00:00:22  [<8010A1B0>] main_loop+0x48/0x100
+2024-06-23 00:00:22  [<80100100>] kernel_thread+0x30/0x40
+2024-06-23 00:00:23 Code: e3500000 1a00000c e5903000 e3530000 (e5933000)
+2024-06-23 00:00:23 ---[ end Kernel panic - not syncing: Fatal exception in interrupt ]---
+

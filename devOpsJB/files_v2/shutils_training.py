@@ -3,6 +3,7 @@ import shutil
 
 # copyu file including meeta data 
 src_file = Path.cwd()/"notes.txt"
+
 dst_file = Path.cwd()/ "dest"/"notes.txt" 
 if src_file.exists():
     dst_file.parent.mkdir(parents=True, exist_ok=True)
