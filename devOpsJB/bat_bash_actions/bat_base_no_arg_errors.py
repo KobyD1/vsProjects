@@ -1,8 +1,8 @@
 from pathlib import Path
 import subprocess
 
-bat_path = Path(__file__).resolve().parent / "script_no_arg.bat"
-print("BAT exists:", bat_path.exists(), "| Path:", bat_path)
+bat_path = Path(__file__).parent / "script_no_arg.bat"
+print(f"&& BAT exists: {bat_path.exists()} | Path: {bat_path}")
 
 result = subprocess.run(
     ["cmd.exe", "/c", str(bat_path)],
@@ -13,6 +13,6 @@ result = subprocess.run(
     errors="replace",  # error printing 
 )
 
-print("Return code:", result.returncode)
-print("STDOUT:", repr(result.stdout))
-print("STDERR:", repr(result.stderr))
+print(f"&& Return code: {result.returncode}")
+print(f"&& STDOUT: {result.stdout!r}")
+print(f"&& STDERR: {result.stderr!r}")
