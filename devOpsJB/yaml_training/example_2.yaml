@@ -1,0 +1,15 @@
+
+
+student:
+  firstName: John
+  lastName: Due
+  age: 34
+  city: TLV
+  country: Israel
+
+grades :
+  - 78
+  - 67
+  - 98
+
+college: HIT

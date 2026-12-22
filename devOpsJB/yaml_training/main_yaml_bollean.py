@@ -10,6 +10,10 @@ with open(file, "r", encoding="utf-8") as f:
     data = yaml.safe_load(f)
 
 
+with open(file, "r", encoding="utf-8") as f:
+    data_by_load = yaml.load(f, Loader=yaml.FullLoader)
+
+
 student = data["student"]
 
 is_adult = student["is_adult"]

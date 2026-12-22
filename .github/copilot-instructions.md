@@ -16,4 +16,4 @@ applyTo: "**/*.py"
 ## Error Handling & Reporting
 - **Explicit Assertions:** Write clear failure messages in assertions (e.g., `assert element.is_visible(), "User dashboard failed to load after login"`).
 - **Clean Code & Docstrings:** Add concise docstrings to test functions describing what scenario is being validated.
-- **Printing** Write clear printingh to console messages only by using f string methdology , add prefix "&&" to each printed message  
+- **Printing** Write clear printing to console messages only by using f string methdology , add prefix "&&" to each printed message  
