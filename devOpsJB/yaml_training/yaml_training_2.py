@@ -12,5 +12,10 @@ with open(file, "r", encoding="utf-8") as f:
     content = yaml.safe_load(f)
 
 student = content["student"]
+grades = content["grades"]
+average_grade = statistics.mean(grades)
 
+print(f"&&student: {student}")
+print(f"&&grades: {grades}")
+print(f"&&average grade: {average_grade}")
 print(f"&&code end")
