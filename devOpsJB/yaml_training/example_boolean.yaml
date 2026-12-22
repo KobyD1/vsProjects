@@ -6,4 +6,5 @@ student:
   is_active: true
   has_paid: False
   has_pass: off
+  in_car_active: NO
 

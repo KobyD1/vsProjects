@@ -14,8 +14,10 @@ with open(file, "r", encoding="utf-8") as f:
 student = content["student"]
 grades = content["grades"]
 average_grade = statistics.mean(grades)
+is_female = content["isFemale"]
 
-print(f"&&student: {student}")
-print(f"&&grades: {grades}")
-print(f"&&average grade: {average_grade}")
-print(f"&&code end")
+print(f"**student: {student}**")
+print(f"**grades: {grades}**")
+print(f"**average grade: {average_grade}**")
+print(f"**is female: {is_female}**")
+print(f"**code end**")

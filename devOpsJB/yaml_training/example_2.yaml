@@ -1,11 +1,12 @@
 
-
+%YAML 1.2
+---
 student:
-  firstName: John
-  lastName: Due
+  firstName: 'John'
+  lastName: 'Due'
   age: 34
-  city: TLV
-  country: Israel
+  city:'TLV'
+  country: 'Israel'
 
 grades :
   - 78
@@ -13,3 +14,6 @@ grades :
   - 98
 
 college: HIT
+
+isFemale : false
+is_active : No
