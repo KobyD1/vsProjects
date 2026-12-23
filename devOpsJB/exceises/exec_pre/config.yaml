@@ -1,0 +1,18 @@
+users :
+  - "John Due1"
+  - "Jane Due1"
+       
+files :
+  - "file3"
+  - "file1"
+       
+county : Israel 
+
+logFilesMin : 3
+
+textToFind:
+  - "Kernel Panic"
+  - "Failed password"
+  
+       
+
