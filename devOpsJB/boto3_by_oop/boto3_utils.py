@@ -37,3 +37,14 @@ class boto3Utils():
         print(f"** Bucket '{bucket_name}' already exists **")
         return False
 
+
+        
+    def create_resources(self):
+        s3_resource = boto3.resource(
+            "s3",
+            endpoint_url="http://127.0.0.1:9000",
+            aws_access_key_id="admin",
+            aws_secret_access_key="DemoPassword123"
+        )
+        return s3_resource
+
