@@ -6,8 +6,10 @@ from botocore.client import BaseClient, Config
 
 class boto3Utils():
 
-    def __init__(self) -> None:
-        pass
+    def __init__(self,url) :
+        self.endpoint_url=url
+        self.aws_access_key_id="admin"
+        self.aws_secret_access_key="DemoPassword123"
 
 
     def create_s3_client(self) -> BaseClient:
@@ -15,9 +17,9 @@ class boto3Utils():
 
         s3 = boto3.client(
         "s3",                                   
-        endpoint_url="http://127.0.0.1:9000",   
-        aws_access_key_id="admin",
-        aws_secret_access_key="DemoPassword123",
+        endpoint_url= self.endpoint_url,   
+        aws_access_key_id= self.aws_access_key_id,
+        aws_secret_access_key=self.aws_secret_access_key,
         region_name="us-east-1",                    
         config=Config(signature_version="s3v4"),   
         )
