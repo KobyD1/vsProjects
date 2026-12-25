@@ -3,7 +3,7 @@ from botocore.client import Config
 
 
 
-bucket = "demo-multiple-v1"  # cap. letters not allowed 
+bucket = "demo-multiple-v2"  # cap. letters not allowed 
 
 
 s3 = boto3.client(

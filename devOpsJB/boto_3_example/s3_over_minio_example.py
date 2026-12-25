@@ -19,7 +19,7 @@ s3 = boto3.client(
     config=Config(signature_version="s3v4"),   # current  last signature method  version 4 
 )
 
-bucket = "demo-bucket4"
+bucket = "demo-bucket8"
 key = "hello1.txt"
 
 s3.create_bucket(Bucket=bucket)                # create bucket 
