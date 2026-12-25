@@ -1,0 +1,6 @@
+docker volume create minio-data
+docker run -d --name minio -p 127.0.0.1:9000:9000 -p 127.0.0.1:9001:9001 -e MINIO_ROOT_USER=admin -e MINIO_ROOT_PASSWORD=DemoPassword123 -v minio-data:/data sourcemation/minio:latest server /data --console-address ":9001"
+docker start ninio
+
+
+the service will open at http://127.0.0.1:9001
