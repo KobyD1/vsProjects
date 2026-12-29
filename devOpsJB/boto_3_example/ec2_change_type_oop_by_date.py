@@ -1,9 +1,10 @@
 
 
 from datetime import datetime
-
 from ec2_utils import ec2Utils
-month_to_change= 11
+
+
+month_to_change= 12
 value_to_change = "t2.large"
 
 ec2_utils = ec2Utils()

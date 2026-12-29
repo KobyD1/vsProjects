@@ -21,3 +21,7 @@ ec2.modify_instance_attribute(
 )
 
 ec2_utils.get_instance_type (ec2,instance_id)
+ec2.stop_instance(InstanceIds=instance_id)
+ec2.start_instance(InstanceIds=instance_id)
+ec2.terminate_instance(InstanceIds=instance_id)
+
