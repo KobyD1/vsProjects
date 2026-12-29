@@ -70,4 +70,5 @@ class ec2Utils():
         volume = ec2.describe_volumes(VolumeIds=[volume_id])["Volumes"][0]
             
         print(" disk size:", volume["Size"], "GB")
+        return volume["Size"]
    

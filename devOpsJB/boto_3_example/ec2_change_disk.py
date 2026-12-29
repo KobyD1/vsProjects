@@ -44,10 +44,12 @@ volume_id = instance["BlockDeviceMappings"][0]["Ebs"]["VolumeId"]
 
 # 3. Get current disk size
 volume = ec2.describe_volumes(VolumeIds=[volume_id])["Volumes"][0]
-    
+size = volume["Size"]    
 
 
 print("Old disk size:", volume["Size"], "GB")
+
+
 
 # 4. Resize disk
 ec2.modify_volume(VolumeId=volume_id,Size=30)

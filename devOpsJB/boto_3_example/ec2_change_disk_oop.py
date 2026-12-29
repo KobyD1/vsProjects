@@ -8,7 +8,6 @@ ec2 = ec2_utils.create_ec2_client()
 response = ec2_utils.create_ec2_instanse(ec2)
 instance_id = response["Instances"][0]["InstanceId"]
 
-
 response = ec2.describe_instances(  InstanceIds=[instance_id])
   
 
