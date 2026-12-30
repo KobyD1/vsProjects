@@ -9,6 +9,7 @@ s3_resource = boto3.resource(
 )
 
 
+
 bucket = s3_resource.Bucket("demo-multiple")
 bucket.objects.all()
 
