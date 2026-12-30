@@ -4,10 +4,12 @@ from boto3.dynamodb.conditions import Key
 # need to run 2 dockers before 
 # docker run -d --name dynamodb-local -p 8000:8000 amazon/dynamodb-local:latest
 # docker run -d --name dynamodb-admin -p 8001:8001 -e DYNAMO_ENDPOINT=http://host.docker.internal:8000 -e AWS_REGION=us-east-1 -e AWS_ACCESS_KEY_ID=localkey123 -e AWS_SECRET_ACCESS_KEY=localsecret123 aaronshaf/dynamodb-admin
+user_ids = ["u_1","u_2","u_3"]
+
 items = [
-    {"user_id": "u_1", "name": "Dana", "role": "QA"},
-    {"user_id": "u_2", "name": "John", "role": "DevOps"},
-    {"user_id": "u_3", "name": "Jane", "role": "DevOps"},
+    {"user_id": user_ids[0], "name": "Dana", "role": "QA"},
+    {"user_id": user_ids[1], "name": "John", "role": "DevOps"},
+    {"user_id": user_ids[2], "name": "Jane", "role": "DevOps"},
 
 
 ]
@@ -56,18 +58,30 @@ def write_items(dynamodb,items,table_name):
 
 
 
-
-
-def delete_items(dynamodb,table_name):
+def delete_items(dynamodb,table_name,users):
     table = dynamodb.Table(table_name)
-    for user_id in ("u_1", "u_2", "u_3","u201"):
+    for user_id in users:
         table.delete_item(Key={"user_id": user_id})
     resp = table.scan()
     print(" Items deleted. Remaining items:", resp["Items"])
 
 
+def get_item_no_scan (dynamodb,key , value):
+    table = dynamodb.Table(table_name)
+    response = table.get_item(Key={key: value})
+        
+
+    if "Item" in response:
+        print(f"Item found ={response["Item"]}")
+    else:
+        print("User not found")
+
+    return response["Item"]
+
 db = get_dynamodb_resource()
 create_table_if_not_exist(db,table_name)
 
 write_items(db,items,table_name)
-# delete_items(db,table_name)
+item= get_item_no_scan(db,"user_id","u_2")
+# delete_items(db,table_name,user_ids)
+print ("end Code")
