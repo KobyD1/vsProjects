@@ -4,7 +4,7 @@ import boto3
 from boto3.dynamodb.conditions import Attr, Key
 
 
-table_name = f"table_hr_{random.randint(1000, 9999)}"
+table_name = f"table_dev_{random.randint(1000, 9999)}"
 # create resouce of dynamodb 
 table_resource = boto3.resource(
         "dynamodb",
@@ -32,9 +32,9 @@ print(" Initial items written.")
 for user_id in ("u_1", "u_2", "u_3","u201"):
     table.delete_item(Key={"user_id": user_id})
 resp = table.scan()  # expensive action on production 
-print(" delete items completed .")
-table.delete()
-print(" delete table completed .")
+# print(" delete items completed .")
+# table.delete()
+# print(" delete table completed .")
 
 
 

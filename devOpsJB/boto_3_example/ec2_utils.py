@@ -8,12 +8,14 @@ class ec2Utils():
 
     def create_ec2_client(self):
         ec2 = boto3.client(
-        "ec2",
-        endpoint_url="http://localhost:5000",
-        aws_access_key_id="test",
-        aws_secret_access_key="test1",
-        region_name="us-east-1")
+            "ec2",
+            endpoint_url="http://localhost:5000",
+            aws_access_key_id="test",
+            aws_secret_access_key="test1",
+            region_name="us-east-1"
+        )
         return ec2
+
 
     def change_instance_disk(self,ec2):
 
@@ -66,7 +68,7 @@ class ec2Utils():
         print("Instance Type:", instance_type)
         return instance_type
 
-    def get_disk_data(self,ec2,volume_id):
+    def get_disk_data(self,ec2,volume_id,new_size):
         volume = ec2.describe_volumes(VolumeIds=[volume_id])["Volumes"][0]
             
         print(" disk size:", volume["Size"], "GB")

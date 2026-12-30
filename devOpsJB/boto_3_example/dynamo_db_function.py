@@ -70,4 +70,4 @@ db = get_dynamodb_resource()
 create_table_if_not_exist(db,table_name)
 
 write_items(db,items,table_name)
-delete_items(db,table_name)
+# delete_items(db,table_name)
