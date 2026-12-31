@@ -66,7 +66,7 @@ def delete_items(dynamodb,table_name,users):
     print(" Items deleted. Remaining items:", resp["Items"])
 
 
-def get_item_no_scan (dynamodb,key , value):
+def get_item_no_scan (dynamodb,table_name,key , value):
     table = dynamodb.Table(table_name)
     response = table.get_item(Key={key: value})
         
@@ -74,7 +74,7 @@ def get_item_no_scan (dynamodb,key , value):
     if "Item" in response:
         print(f"Item found ={response["Item"]}")
     else:
-        print("User not found")
+        print("Item not found")
 
     return response["Item"]
 
@@ -82,6 +82,6 @@ db = get_dynamodb_resource()
 create_table_if_not_exist(db,table_name)
 
 write_items(db,items,table_name)
-item= get_item_no_scan(db,"user_id","u_2")
+item= get_item_no_scan(db,table_name,"user_id","u_2")
 # delete_items(db,table_name,user_ids)
 print ("end Code")

@@ -2,7 +2,6 @@
 
 import os
 
-
 file_text_name = "notes_with_text1.txt" #  create file with text , into diffrent lines 
 with open(file_text_name, "w", encoding="utf-8") as f:
     f.write(f"Line1\n")
